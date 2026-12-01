@@ -14,11 +14,11 @@ x install IRIS-Mini
 
 ## Code insight
 
-Total: **7,610** lines of code across **22** files in the top 5 languages.
+Total: **7,692** lines of code across **22** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Json | 6,572 | 0 | 2 | 4 |
+| Json | 6,654 | 0 | 2 | 4 |
 | TypeScript | 585 | 1 | 90 | 11 |
 | Tsx | 376 | 0 | 52 | 4 |
 | JavaScript | 30 | 0 | 5 | 2 |
@@ -33,7 +33,7 @@ Total: **7,610** lines of code across **22** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v1.1.1` (2026-05-13)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-11-30
 - **Assets in release**: 1
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **7,610** lines of code across **22** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 1 · **Merged PRs**: 230 · **Open PRs**: 5 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 919
+- **Releases**: 1 · **Merged PRs**: 235 · **Open PRs**: 5 · **Closed issues**: 0 · **Open issues**: 0 · **Commits**: 929
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-03 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-05 | 1 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-10 | 1 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-04 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-06 | 1 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-11 | 1 | 0 | 0 | 0 | 0 | 0 |
 
 ## Release assets
 
@@ -70,4 +70,4 @@ Install metadata for IRIS-Mini lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:26:38Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:22:35Z._
